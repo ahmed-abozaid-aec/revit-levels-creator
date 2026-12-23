@@ -13,7 +13,7 @@ Creates 100 Levels, a Floor Plan for each and a Sheet with that plan centred on 
 
 **[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/4YPIcsDxfbY)**: the first run, the names, the sheets, the 3D stack, a second run with duplicates (Continue and Stop) and the single Undo.
 
-**[Read the full case study](https://ahmed20abozaid24-sudo.github.io/levels-creator/)** on the portfolio website.
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/levels-creator/)** on the portfolio website.
 
 *Short version: [24-second demo clip](evidence/demo/levels-demo.mp4).*
 
@@ -120,4 +120,4 @@ No automated test project. Checked in real runs in Revit 2024 on 10 Dec 2026, re
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · BIM Developer · [Portfolio](https://ahmed20abozaid24-sudo.github.io/) · Project documentation only. Source code is not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.
