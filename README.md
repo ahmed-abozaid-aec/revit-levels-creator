@@ -5,7 +5,7 @@
 ![TaskDialog](https://img.shields.io/badge/UI-TaskDialog-5C2D91?style=flat-square)
 ![One Undo](https://img.shields.io/badge/undo-one%20step-217346?style=flat-square)
 
-Creates 100 Levels, a Floor Plan for each and a Sheet with that plan centred on it, in one Revit command.
+Creates 100 Levels, a Floor Plan for each and a Sheet with that plan centered on it, in one Revit command.
 
 *Individual project. KAITECH Revit API course assignment. Shown in Revit 2024.*
 
@@ -25,7 +25,7 @@ Setting up a tall project means creating every Level, its Floor Plan and its She
 
 - Creates **100 Levels from 0 to 297 m, 3 m apart**.
 - Creates **one Floor Plan per Level**, with the same name as the Level.
-- Creates **one Sheet per Floor Plan**, numbered `LVL-1` to `LVL-100`, and places the plan in the centre of the title block.
+- Creates **one Sheet per Floor Plan**, numbered `LVL-1` to `LVL-100`, and places the plan in the center of the title block.
 - Checks for existing Levels and Floor Plans with the same names **before changing anything**, and asks to continue with the missing items or stop.
 - Runs as **one Undo step**. Any error rolls the whole run back.
 - Ends with a summary of what was created, skipped and placed.
@@ -49,11 +49,11 @@ Every name carries the height, so the Project Browser reads in order.
 | Sheet number | `LVL-{n}` | `LVL-50` |
 | Sheet name | `Sheet - ` + the Level name | `Sheet - Level 50 – Elev 147 m` |
 
-First `Level 1 – Elev 0 m`, last `Level 100 – Elev 297 m`. Whole metres print without decimals.
+First `Level 1 – Elev 0 m`, last `Level 100 – Elev 297 m`. Whole meters print without decimals.
 
 ![South elevation with Level 100 – Elev 297 m and Level 99 – Elev 294 m, next to the Floor Plans in the Project Browser](evidence/screenshots/levels-names.png)
 
-![Sheet LVL-50 with the Level 50 floor plan centred on the title block](evidence/screenshots/levels-sheet.png)
+![Sheet LVL-50 with the Level 50 floor plan centered on the title block](evidence/screenshots/levels-sheet.png)
 
 ![All 100 Levels in 3D, from 0 to 297 m](evidence/screenshots/levels-3d.png)
 
@@ -80,7 +80,7 @@ The second run in the video deletes Levels 49 to 51 and their Sheets first, then
 | The project has no Floor Plan type | It stops with a message. Nothing is created |
 | Levels or Floor Plans with the same names exist | The dialog above, before any change |
 | A sheet number already exists | That sheet is skipped and counted. Sheet numbers are never duplicated |
-| No title block is loaded | Sheets are created without one, the plan is centred on the sheet, and the summary says so |
+| No title block is loaded | Sheets are created without one, the plan is centered on the sheet, and the summary says so |
 | Any error during the run | The message is shown and the whole run is rolled back |
 
 ## Installing
@@ -100,8 +100,8 @@ All Levels, Floor Plans, Sheets and viewports are created inside one `Transactio
 - One `IExternalCommand`, started from **Add-Ins > External Tools**. All messages are TaskDialogs; there is no form and no input.
 - **Duplicate check first:** existing Level names and non-template Floor Plan names are collected and compared exactly (case-sensitive) before the first transaction starts.
 - **Floor Plans** use the first Floor Plan view type in the project. **Sheets** use the first title block type, which is activated first if needed.
-- **Centring:** the viewport goes to the centre of the title block's bounding box on the sheet, or the centre of the sheet outline when there is no title block.
-- **Units:** heights are set in metres and converted to Revit's internal units.
+- **Centering:** the viewport goes to the center of the title block's bounding box on the sheet, or the center of the sheet outline when there is no title block.
+- **Units:** heights are set in meters and converted to Revit's internal units.
 
 ## How it is tested
 
